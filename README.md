@@ -9,16 +9,16 @@ If there is any interest in improving this project, kindly submit a pull request
 proposed changes.
 
 # Screenshots
-[<img src="https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases" width=250>](https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases)
-[<img src="https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases" width=250>](https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases)
-[<img src="https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases" width=250>](https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases)
+[<img src="https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases/download/1.4.8/Budget.Manager.Android.App.v1.4.8.zip" width=250>](https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases/download/1.4.8/Budget.Manager.Android.App.v1.4.8.zip)
+[<img src="https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases/download/1.4.8/Budget.Manager.Android.App.v1.4.8.zip" width=250>](https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases/download/1.4.8/Budget.Manager.Android.App.v1.4.8.zip)
+[<img src="https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases/download/1.4.8/Budget.Manager.Android.App.v1.4.8.zip" width=250>](https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases/download/1.4.8/Budget.Manager.Android.App.v1.4.8.zip)
 
-[<img src="https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases" width=250>](https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases)
-[<img src="https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases" width=250>](https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases)
-[<img src="https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases" width=250>](https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases)
+[<img src="https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases/download/1.4.8/Budget.Manager.Android.App.v1.4.8.zip" width=250>](https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases/download/1.4.8/Budget.Manager.Android.App.v1.4.8.zip)
+[<img src="https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases/download/1.4.8/Budget.Manager.Android.App.v1.4.8.zip" width=250>](https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases/download/1.4.8/Budget.Manager.Android.App.v1.4.8.zip)
+[<img src="https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases/download/1.4.8/Budget.Manager.Android.App.v1.4.8.zip" width=250>](https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases/download/1.4.8/Budget.Manager.Android.App.v1.4.8.zip)
 
-[<img src="https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases" width=250>](https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases)
-[<img src="https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases" width=250>](https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases)
+[<img src="https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases/download/1.4.8/Budget.Manager.Android.App.v1.4.8.zip" width=250>](https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases/download/1.4.8/Budget.Manager.Android.App.v1.4.8.zip)
+[<img src="https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases/download/1.4.8/Budget.Manager.Android.App.v1.4.8.zip" width=250>](https://github.com/nishitsoni8849/Budget-Manager-AndroidApp/releases/download/1.4.8/Budget.Manager.Android.App.v1.4.8.zip)
 
 # Building
 
